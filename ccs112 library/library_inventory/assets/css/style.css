@@ -1,0 +1,8 @@
+body { background: #f4f6fb; font-family: system-ui, "Segoe UI", Roboto, sans-serif; }
+.navbar-brand { font-weight: 600; }
+.card { border: none; border-radius: .75rem; }
+.table th { white-space: nowrap; }
+@media (max-width: 576px) {
+  .navbar .btn { margin-top: .4rem; }
+  h1 { font-size: 1.15rem; }
+}
